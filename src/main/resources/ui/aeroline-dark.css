@@ -1,0 +1,25 @@
+.root { -fx-background-color: #0f1a2e; -fx-base: #1b2a44; -fx-control-inner-background: #16233a; -fx-text-fill: #e6edf7; }
+.label, .check-box, .radio-button { -fx-text-fill: #e6edf7; }
+.topbar { -fx-background-color: #13213a; -fx-border-color: #22324f; }
+.topbar-user, .h1, .h2 { -fx-text-fill: #f1f5fb; }
+.muted { -fx-text-fill: #93a3bb; }
+.page-scroll { -fx-background: #0f1a2e; }
+.card, .flight-card, .login-card, .stat-card { -fx-background-color: #16233a; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 12, 0, 0, 2); }
+.sidebar { -fx-background-color: #0a1222; }
+.secondary { -fx-background-color: #22324f; -fx-text-fill: #e6edf7; }
+.secondary:hover { -fx-background-color: #2c3f60; }
+.wallet { -fx-background-color: #1e3a66; -fx-text-fill: #cfe0ff; }
+.text-field, .password-field, .text-area, .combo-box, .date-picker, .spinner { -fx-background-color: #16233a; -fx-text-fill: #e6edf7; -fx-border-color: #2c3f60; -fx-border-radius: 8; }
+.table-view { -fx-background-color: #16233a; }
+.table-view .column-header, .table-view .column-header-background { -fx-background-color: #1b2a44; }
+.table-view .column-header .label { -fx-text-fill: #cfd9e8; }
+.table-row-cell { -fx-background-color: #16233a; -fx-text-fill: #e6edf7; }
+.table-row-cell:odd { -fx-background-color: #19283f; }
+.table-row-cell:selected { -fx-background-color: #2b5fb0; }
+.table-cell { -fx-text-fill: #e6edf7; }
+.notification-unread { -fx-background-color: #1e3358; }
+.seat { -fx-background-color: #22324f; -fx-text-fill: #cfe0ff; }
+.chart-plot-background { -fx-background-color: #16233a; }
+.axis-label, .axis .tick-label, .chart-legend-item, .chart-pie-label { -fx-text-fill: #cfd9e8; -fx-fill: #cfd9e8; }
+.dialog-pane, .dialog-pane > .content, .dialog-pane .header-panel { -fx-background-color: #16233a; }
+.dialog-pane .header-panel .label { -fx-text-fill: #f1f5fb; }
